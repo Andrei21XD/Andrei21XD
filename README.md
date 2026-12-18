@@ -8,6 +8,9 @@ I build browser extensions, web apps and mobile apps, mostly in TypeScript and J
 
 - **[Gridshot](https://github.com/Andrei21XD/gridshot)**: Chrome/Edge extension for full-page screenshots that also capture scrollable data grids, wide tables and virtualized lists, plus table export to Excel/CSV.
   [Chrome Web Store](https://chromewebstore.google.com/detail/lkjiikkofbcpdiaoogokeplpdndegcmb) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/fniccficmocdojpnbaaapeldahfckcle)
+
+  <img src="gridshot-demo.gif" alt="Gridshot demo: a normal screenshot cuts the grid off, Gridshot scrolls the grid and stitches it into one image" width="640">
+
 - **[firebase-export-to-json](https://github.com/Andrei21XD/firebase-export-to-json)**: Node.js script that exports a Firestore document, subcollections included, to JSON for backups and data migration.
 
 #### Stack
