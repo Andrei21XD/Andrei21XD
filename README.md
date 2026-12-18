@@ -2,6 +2,8 @@
 
 I build browser extensions, web apps and mobile apps, mostly in TypeScript and JavaScript.
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/O7H02BQKXV)
+
 #### Featured
 
 - **[Gridshot](https://github.com/Andrei21XD/gridshot)**: Chrome/Edge extension for full-page screenshots that also capture scrollable data grids, wide tables and virtualized lists, plus table export to Excel/CSV.
