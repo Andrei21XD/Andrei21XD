@@ -1,0 +1,21 @@
+### Hi, I'm Andrei
+
+I build browser extensions, web apps and mobile apps, mostly in TypeScript and JavaScript.
+
+#### Featured
+
+- **[Gridshot](https://github.com/Andrei21XD/gridshot)**: Chrome/Edge extension for full-page screenshots that also capture scrollable data grids, wide tables and virtualized lists, plus table export to Excel/CSV.
+  [Chrome Web Store](https://chromewebstore.google.com/detail/lkjiikkofbcpdiaoogokeplpdndegcmb) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/fniccficmocdojpnbaaapeldahfckcle)
+- **[firebase-export-to-json](https://github.com/Andrei21XD/firebase-export-to-json)**: Node.js script that exports a Firestore document, subcollections included, to JSON for backups and data migration.
+
+#### Stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
